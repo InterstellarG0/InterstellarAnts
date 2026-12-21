@@ -1,5 +1,10 @@
 # Interstellar Ants
 
+<!-- iti-readme-front-door -->
+![Interstellar Ants: Walk a living colony.](.github/iti-readme-banner.svg)
+
+**[Play on itch.io](https://interstellarg0.itch.io/interstellar-ants) · [Browse the ITI Arcade](https://github.com/InterstellarG0/iti-browser-arcade)**
+
 Walk a living 3D ant colony in first person. The ants remember you.
 
 Interstellar Ants is a walkable 3D ant colony simulation. You spawn in the Neon Nest and explore a seeded, endless world on foot: worker crews build, named NPCs remember your conversations, a night watch patrols by lamplight, scout parties roam the wilds, and a telescope ant watches a signal from Andromeda that gets clearer every night.
